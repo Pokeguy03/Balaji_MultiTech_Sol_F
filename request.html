@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Service - Balaji Multi-Tech Solutions</title>
+    <link rel="stylesheet" href="css/service.css">
+    <link rel="stylesheet" href="css/request.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Balaji Multi-Tech Solutions</div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="request.html" class="active">Request Form</a></li>
+                </ul>
+            </nav>
+            <button class="call-btn">
+                <span>📞</span> <span class="call-text">Call Now</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="request-page">
+        <div class="form-container">
+            <p class="form-top-title">Request a Service</p>
+            <h2 class="form-main-title">Fill in the details and we'll get back to you soon</h2>
+
+            <div class="request-card">
+                <form id="serviceRequestForm">
+                    <div class="input-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="custName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Select Service *</label>
+                        <select id="serviceType" required>
+                            <option value="" disabled selected>Choose a service</option>
+                            <option value="AC Service">AC Service and Cleaning</option>
+                            <option value="Water Purifier">RO Water Purifier installation and Service</option>
+                            <option value="Inverter">Inverter installation and wiring</option>
+                            <option value="CCTV">CCTV setup and Repair</option>
+                            <option value="Cash Counting">Cash Counting Machine</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Service Location *</label>
+                        <input type="text" id="location" placeholder="Enter your complete address" required>
+                    </div>
+
+                    <div class="date-time-row">
+                        <div class="input-group">
+                            <label>Preferred Date *</label>
+                            <input type="date" id="serviceDate" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Preferred Time *</label>
+                            <select id="serviceTime" required>
+                                <option value="" disabled selected>Select time</option>
+                                <option value="8 AM - 12 PM">Morning (8 AM - 12 PM)</option>
+                                <option value="12 PM - 4 PM">Afternoon (12 PM - 4 PM)</option>
+                                <option value="4 PM - 8 PM">Evening (4 PM - 8 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" id="custPhone" placeholder="Enter your contact number" required>
+                    </div>
+
+                    <button type="submit" class="submit-request-btn">Submit Request</button>
+                </form>
+
+                <hr class="form-divider">
+
+                <div class="trust-icons">
+                    <div class="trust-item">
+                        <span class="icon-bolt">⚡</span>
+                        <p>Fast Response</p>
+                    </div>
+                    <div class="trust-item">
+                        <span class="icon-lock">🔒</span>
+                        <p>Secure Booking</p>
+                    </div>
+                    <div class="trust-item">
+                        <span class="icon-check">✔️</span>
+                        <p>Verified Technicians</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Balaji Multi-Tech Solutions</h3>
+                <p>Professional home services at your doorstep. Trusted by thousands of customers.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="#services">Air conditioner Service</a></li>
+                    <li><a href="#services">Water purifier Service</a></li>
+                    <li><a href="#services">Inverter and Battery Service</a></li>
+                    <li><a href="#services">CCTV Camera Service</a></li>
+                    <li><a href="#services">Cash Counting Machine service</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><strong>Akash S</strong></p>
+                <p>Phone: +91 93842 50035</p>
+                <p>Email: balajimultitechsolutions@gmail.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 Balaji Multi-Tech Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+    <div class="whatsapp-chat-container">
+        <button class="whatsapp-btn-rectangular" onclick="openWhatsApp()">
+            Chat & Book Now
+        </button>
+
+        <button class="whatsapp-btn-circular" onclick="openWhatsApp()" aria-label="Chat on WhatsApp">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H6L10 22L10 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z"
+                    fill="white" />
+            </svg>
+        </button>
+    </div>
+    <script src="js/service.js"></script>
+    <script>
+        document.getElementById('serviceRequestForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Collecting values using the IDs added above
+            const name = document.getElementById('custName').value;
+            const service = document.getElementById('serviceType').value;
+            const address = document.getElementById('location').value;
+            const date = document.getElementById('serviceDate').value;
+            const time = document.getElementById('serviceTime').value;
+            const phone = document.getElementById('custPhone').value;
+
+            const myNumber = "919384250035";
+
+            const message = "Hello Balaji Multi-Tech Solutions, I would like to book a service.%0A%0A" +
+                "*Customer Details:*%0A" +
+                "--------------------------%0A" +
+                "*Name:* " + encodeURIComponent(name) + "%0A" +
+                "*Service:* " + encodeURIComponent(service) + "%0A" +
+                "*Address:* " + encodeURIComponent(address) + "%0A" +
+                "*Date:* " + encodeURIComponent(date) + "%0A" +
+                "*Time:* " + encodeURIComponent(time) + "%0A" +
+                "*Contact:* " + encodeURIComponent(phone);
+
+            const whatsappURL = "https://wa.me/" + myNumber + "?text=" + message;
+            window.open(whatsappURL, '_blank');
+        });
+    </script>
+</body>
+
+</html>

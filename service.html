@@ -4,221 +4,458 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Balaji Multi-Tech Solutions - Smart Sales & Reliable Services</title>
+    <title>Balaji Multi-Tech Solutions - Services</title>
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/service.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
+
     <!-- Header -->
     <header>
         <div class="header-container">
-            <div class="logo">Balaji Multi-Tech Solutions</div>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="logo">
+                <img src="images/Logo.jpeg" alt="BMS Logo"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjUwIiB5PSI1MCIgZm9udC1zaXplPSI0MCIgZmlsbD0iIzMzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+Qk1TPC90ZXh0Pjwvc3ZnPg=='" />
+
+            </div>
+
+
             <nav class="nav-menu">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="product.html">Products</a></li>
                     <li><a href="service.html" class="active">Services</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
                     <li><a href="request.html">Request Form</a></li>
                 </ul>
             </nav>
-            <button class="call-btn">
-                <span>📞</span> <span class="call-text">Call Now</span>
-            </button>
+
+            <div class="header-actions">
+                <a href="tel:+919384250035" class="header-icon-btn icon-phone" aria-label="Call Now">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                </a>
+                <a href="https://wa.me/919384250035?text=Hello!%20I%20would%20like%20to%20book%20a%20service."
+                    class="header-icon-btn icon-whatsapp" aria-label="Chat on WhatsApp" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19L7.55 18.82L4.43 19.64L5.26 16.6L5.08 16.29C4.24 14.94 3.8 13.45 3.8 11.91C3.8 7.37 7.5 3.67 12.04 3.67C14.25 3.67 16.32 4.53 17.89 6.09C19.45 7.65 20.32 9.73 20.32 11.92C20.32 16.46 16.61 20.16 12.05 20.16ZM16.59 14.86C16.34 14.73 15.12 14.13 14.89 14.05C14.66 13.97 14.5 13.92 14.33 14.17C14.17 14.42 13.69 14.99 13.54 15.16C13.39 15.33 13.25 15.35 13 15.22C12.75 15.09 11.95 14.83 11 13.99C10.26 13.33 9.76 12.52 9.61 12.26C9.46 12 9.6 11.87 9.72 11.75C9.83 11.63 9.97 11.45 10.09 11.31C10.21 11.17 10.25 11.07 10.33 10.91C10.42 10.74 10.37 10.61 10.31 10.48C10.25 10.36 9.75 9.13 9.54 8.63C9.33 8.13 9.13 8.2 8.97 8.2H8.56C8.42 8.2 8.18 8.25 7.97 8.48C7.76 8.71 7.17 9.27 7.17 10.4C7.17 11.53 7.98 12.63 8.1 12.79C8.21 12.95 9.76 15.34 12.13 16.37C12.69 16.61 13.13 16.76 13.48 16.87C14.03 17.04 14.54 17.02 14.94 16.96C15.39 16.89 16.34 16.39 16.54 15.83C16.74 15.27 16.74 14.79 16.68 14.68C16.62 14.58 16.48 14.53 16.59 14.86Z">
+                        </path>
+                    </svg>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
-    <section class="services" id="services">
-        <div class="services-container">
-            <div class="services-header-box">
-                <div class="header-icon-bg" style="margin: 0 auto 15px auto;">
-                    <span class="icon">🛠️</span>
-                </div>
-                <h2 class="section-title">Our Services</h2>
-                <p class="services-subtitle">Professional installation, maintenance, and repair services delivered by
-                    skilled technicians</p>
-            </div>
 
-            <div class="services-grid">
-                <div class="service-card card-blue">
-                    <div class="card-header">
-                        <div class="header-icon-bg">
-                            <span class="icon">✈️</span>
-                        </div>
+    <main>
+        <!-- Hero Section -->
+        <section class="service-hero">
+            <span class="service-hero-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                    </path>
+                </svg>
+            </span>
+            <p>Our Services</p>
+            <h1>Professional installation, maintenance, and repair services delivered by skilled technicians</h1>
+        </section>
+
+        <!-- Services List -->
+        <section class="service-list-section">
+            <div class="service-list-container">
+
+                <!-- AC Service -->
+                <div class="service-bar bar-ac" id="ac">
+                    <div class="service-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="service-content">
                         <h3>Air Conditioner Service</h3>
                         <p>Complete AC maintenance including deep cleaning, gas refill, filter replacement, and
                             performance optimization.</p>
                     </div>
-                    <div class="card-body">
-                        <h4>WHAT WE DO</h4>
-                        <ul>
-                            <li>Deep Cleaning</li>
-                            <li>Gas Refill</li>
-                            <li>Filter Replacement</li>
-                            <li>Performance Check</li>
-                            <li>Leak Detection</li>
-                        </ul>
-                        <a href="request.html" class="book-btn"
-                            style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+                    <div class="service-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M7 10l5 5 5-5z" />
+                        </svg>
                     </div>
                 </div>
-
-                <div class="service-card card-cyan">
-                    <div class="card-header">
-                        <div class="header-icon-bg">
-                            <span class="icon">💧</span>
+                <!-- AC Details -->
+                <div class="service-details">
+                    <div class="sub-service-grid">
+                        <div class="sub-service-card">
+                            <img src="images/AC_General_Service.png" alt="General Service" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>General Service</h4>
+                                <p>Complete AC maintenance including cleaning, filter replacement, and performance
+                                    check.</p>
+                            </div>
                         </div>
-                        <h3>Water Purifier Service</h3>
-                        <p>Professional RO water purifier installation, regular maintenance, filter changes, and TDS
-                            testing.</p>
+                        <div class="sub-service-card">
+                            <img src="images/AC_Gas Refill.png" alt="Gas Refilling" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Gas Refilling</h4>
+                                <p>Professional refrigerant gas refilling to restore cooling efficiency.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/AC_Jet.png" alt="Jet Water Service" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Jet Form Service</h4>
+                                <p>High-pressure water jet cleaning for deep cleaning of AC coils.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/gas leakage.jpg" alt="Checking Gas Leak" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Gas Leak Check</h4>
+                                <p>Thorough inspection and detection of refrigerant leaks.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/AC_Copper.png" alt="Copper Extension" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Copper Extension</h4>
+                                <p>Copper pipe extension for flexible AC placement options.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/AC_Circuit_complaint.jpeg" alt="Circuit Complaints"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>PCB/Circuit Repair</h4>
+                                <p>Expert diagnosis and repair of electrical circuit issues.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/AC_Reinstall.png" alt="Reinstallation" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Reinstallation</h4>
+                                <p>Complete AC removal, safe transportation, and professional reinstallation at new
+                                    location.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="card-body">
-                        <h4>WHAT WE DO</h4>
-                        <ul>
-                            <li>Installation</li>
-                            <li>Filter Replacement</li>
-                            <li>Maintenance</li>
-                            <li>Leak Repair</li>
-                            <li>TDS Testing</li>
-                        </ul>
-                        <a href="request.html" class="book-btn"
-                            style="text-decoration: none; display: block; text-align: center;">Book Now</a>
-                    </div>
+                    <a href="request.html?service=ac" class="service-book-btn btn-ac">Book a Service</a>
                 </div>
 
-                <div class="service-card card-orange">
-                    <div class="card-header">
-                        <div class="header-icon-bg">
-                            <span class="icon">⚡</span>
-                        </div>
-                        <h3>Inverter and Battery Service</h3>
-                        <p>Expert inverter installation, battery setup, regular maintenance, and troubleshooting for
-                            power backup.</p>
+                <!-- CCTV Service -->
+                <div class="service-bar bar-cctv" id="cctv">
+                    <div class="service-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z">
+                            </path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
                     </div>
-                    <div class="card-body">
-                        <h4>WHAT WE DO</h4>
-                        <ul>
-                            <li>Installation</li>
-                            <li>Battery Setup</li>
-                            <li>Wiring Work</li>
-                            <li>Testing</li>
-                            <li>Maintenance</li>
-                        </ul>
-                        <a href="request.html" class="book-btn"
-                            style="text-decoration: none; display: block; text-align: center;">Book Now</a>
-                    </div>
-                </div>
-
-                <div class="service-card card-purple">
-                    <div class="card-header">
-                        <div class="header-icon-bg">
-                            <span class="icon">📷</span>
-                        </div>
+                    <div class="service-content">
                         <h3>CCTV Camera Service</h3>
-                        <p>Complete CCTV installation, camera configuration, DVR/NVR setup, and ongoing maintenance
-                            support.</p>
+                        <p>Complete CCTV installation, camera configuration, DVR/NVR setup, remote viewing access, and
+                            ongoing maintenance support.</p>
                     </div>
-                    <div class="card-body">
-                        <h4>WHAT WE DO</h4>
-                        <ul>
-                            <li>Installation</li>
-                            <li>DVR/NVR Setup</li>
-                            <li>Remote Access</li>
-                            <li>Maintenance</li>
-                            <li>Camera Repair</li>
-                        </ul>
-                        <a href="request.html" class="book-btn"
-                            style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+                    <div class="service-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M7 10l5 5 5-5z" />
+                        </svg>
                     </div>
                 </div>
-
-                <div class="service-card card-green">
-                    <div class="card-header">
-                        <div class="header-icon-bg">
-                            <span class="icon">🔢</span>
+                <!-- CCTV Details -->
+                <div class="service-details">
+                    <div class="sub-service-grid">
+                        <div class="sub-service-card">
+                            <img src="images/CCTV_Reinstall.jpeg" alt="Installation & Reinstallation"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Installation & Reinstallation</h4>
+                                <p>Professional CCTV camera installation and reinstallation services for homes and
+                                    businesses.</p>
+                            </div>
                         </div>
+                        <div class="sub-service-card">
+                            <img src="images/CCTV_Security_Monitor.png" alt="Security Monitoring & Crime Prevention"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Security Monitoring & Crime Prevention</h4>
+                                <p>Advanced monitoring solutions with power fluctuation protection for uninterrupted
+                                    surveillance.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/CCTV_Program.png" alt="Program Installation" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Program Installation</h4>
+                                <p>DVR/NVR software setup, remote viewing configuration, and mobile app integration.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/CCTV_Security_Monitor.png" alt="Date & Time Synchronization"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Date & Time Synchronization</h4>
+                                <p>Fixing date and time fluctuation issues for accurate recording and playback.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/Wifi_Camera.webp" alt="Wifi Camera" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Wifi Camera</h4>
+                                <p>Install a smart wireless IP camera by inserting an SD card, connecting power,
+                                    scanning the QR code, and entering your Wi-Fi password.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="request.html?service=cctv" class="service-book-btn btn-cctv">Book a Service</a>
+                </div>
+
+                <!-- Water Purifier Service -->
+                <div class="service-bar bar-water" id="water">
+                    <div class="service-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>Water Purifier Service</h3>
+                        <p>Professional RO water purifier installation, regular maintenance, filter changes, repair
+                            services, and TDS testing.</p>
+                    </div>
+                    <div class="service-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M7 10l5 5 5-5z" />
+                        </svg>
+                    </div>
+                </div>
+                <!-- Water Details -->
+                <div class="service-details">
+                    <div class="sub-service-grid">
+                        <div class="sub-service-card">
+                            <img src="images/RO_Install.png" alt="Installation & Reinstallation"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Installation & Reinstallation</h4>
+                                <p>Complete water purifier installation and reinstallation with proper plumbing
+                                    connections.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/RO_Not Working.png" alt="Purifier Not Working" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Purifier Not Working</h4>
+                                <p>Comprehensive troubleshooting and repair for non-functional water purifiers and
+                                    filter issues.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/RO_Water_Leak.png" alt="Water Leakage Repair" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Water Leakage Repair</h4>
+                                <p>Fast detection and repair of water leakage issues from purifier and connections.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/filter  for tasting.webp" alt=" Filter change for Tasting"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Filter change for Tasting </h4>
+                                <p>To address taste issues in your reverse osmosis (RO) system, the primary
+                                    recommendation is to replace the post-carbon filter.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="request.html?service=water" class="service-book-btn btn-water">Book a Service</a>
+                </div>
+
+                <!-- Inverter Service -->
+                <div class="service-bar bar-power" id="power">
+                    <div class="service-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3>Inverter & Battery Service</h3>
+                        <p>Expert inverter installation and battery setup.</p>
+                    </div>
+                    <div class="service-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M7 10l5 5 5-5z" />
+                        </svg>
+                    </div>
+                </div>
+                <!-- Power Details -->
+                <div class="service-details">
+                    <div class="sub-service-grid">
+                        <div class="sub-service-card">
+                            <img src="images/Battery_Board_Complaints.png" alt="Board Complaints of inverter"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Board Complaints of inverter</h4>
+                                <p>Expert diagnosis and repair of inverter board issues and electrical faults.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/battery reinstall.jpg" alt="Reinstallation inverter and battery"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Reinstallation inverter and battery</h4>
+                                <p>Safe removal and professional reinstallation of inverter and battery systems.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/Battery_Condition_BG.png" alt="Battery Condition Check"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Battery Condition Check</h4>
+                                <p>Thorough battery health inspection and performance testing for optimal backup.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/Inverter_Battery_Charge.png" alt="Battery Charging System"
+                                class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Battery Charging System</h4>
+                                <p>Charging system maintenance and optimization for extended battery life.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="request.html?service=inverter" class="service-book-btn btn-power">Book a Service</a>
+                </div>
+
+                <!-- Cash Machine Service (Extra) -->
+                <div class="service-bar bar-cash" id="cash">
+                    <div class="service-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                            <circle cx="12" cy="12" r="2"></circle>
+                            <path d="M6 12h.01M18 12h.01"></path>
+                        </svg>
+                    </div>
+                    <div class="service-content">
                         <h3>Cash Counting Machine Service</h3>
                         <p>Installation, calibration, maintenance, and repair services for cash counting machines with
                             sensor cleaning.</p>
                     </div>
-                    <div class="card-body">
-                        <h4>WHAT WE DO</h4>
-                        <ul>
-                            <li>Installation</li>
-                            <li>Calibration</li>
-                            <li>Sensor Cleaning</li>
-                            <li>Maintenance</li>
-                            <li>Repair</li>
-                        </ul>
-                        <a href="request.html" class="book-btn"
-                            style="text-decoration: none; display: block; text-align: center;">Book Now</a>
+                    <div class="service-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M7 10l5 5 5-5z" />
+                        </svg>
                     </div>
                 </div>
+                <!-- Cash Details -->
+                <div class="service-details">
+                    <div class="sub-service-grid">
+                        <div class="sub-service-card">
+                            <img src="images/CCTV Callibration.png" alt="Calibration" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>Calibration</h4>
+                                <p>Fine-tuning for accurate counting and detection.</p>
+                            </div>
+                        </div>
+                        <div class="sub-service-card">
+                            <img src="images/CM_Machine_General.png" alt="General Service" class="sub-service-img">
+                            <div class="sub-service-info">
+                                <h4>General Service</h4>
+                                <p>Complete maintenance and servicing for optimal cash counting machine performance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="request.html?service=cash" class="service-book-btn btn-cash">Book a Service</a>
+                </div>
+
             </div>
-            <div class="reinstall-banner">
-                <h3>Reinstallation Services Available</h3>
-                <p>Moving to a new home or office? We provide complete reinstallation services for all products listed
-                    above.</p>
-                <a href="contact.html" class="reinstall-btn">Contact for Reinstallation</a>
+
+            <!-- Help CTA -->
+            <div class="help-cta">
+                <h3>Need Help with Another Service?</h3>
+                <p>We also provide services for Cash Counting Machines and other home appliances. Contact us to discuss
+                    your specific requirements.</p>
+                <a href="request.html" class="contact-btn">Contact Us</a>
             </div>
-        </div>
-    </section>
+
+        </section>
+    </main>
+
     <!-- Footer -->
     <footer>
         <div class="footer-container">
             <div class="footer-column">
-                <h3>Balaji Multi-Tech Solutions</h3>
+                <h3 class="logo-text">
+                    <img src="images/Logo.jpeg" alt="BMS" style="height:30px; vertical-align:middle; margin-right:5px;"
+                        onerror="this.style.display='none'" />
+                    Balaji MultiTech Solutions
+                </h3>
                 <p>Professional home services at your doorstep. Trusted by thousands of customers.</p>
             </div>
+
             <div class="footer-column">
-                <h3>Quick Links</h3>
+                <h4>Quick Links</h4>
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="product.html">Products</a></li>
                     <li><a href="service.html">Services</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
+
             <div class="footer-column">
-                <h3>Our Services</h3>
+                <h4>Our Services</h4>
                 <ul>
-                    <li><a href="#services">Air conditioner Service</a></li>
-                    <li><a href="#services">Water purifier Service</a></li>
-                    <li><a href="#services">Inverter and Battery Service</a></li>
-                    <li><a href="#services">CCTV Camera Service</a></li>
-                    <li><a href="#services">Cash Counting Machine service</a></li>
+                    <li><a href="service.html">AC Service & Cleaning</a></li>
+                    <li><a href="service.html">Water Purifier</a></li>
+                    <li><a href="service.html">Inverter Installation</a></li>
+                    <li><a href="service.html">CCTV Setup</a></li>
+                    <li><a href="service.html">Cash Counting Machine</a></li>
                 </ul>
             </div>
+
             <div class="footer-column">
-                <h3>Contact Us</h3>
-                <p><strong>Akash S</strong></p>
-                <p>Phone: +91 93842 50035</p>
-                <p>Email: balajimultitechsolutions@gmail.com</p>
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>Akash S B.E</li>
+                    <li>Phone: +91 93842 50035</li>
+                    <li>Email: balajimultitechsolutions@gmail.com</li>
+                </ul>
+                <p style="margin-top: 1rem; font-size: 0.8rem;">
+                    Address: Nookampalayam Road, Perumbakkam, Chennai - 600100
+                </p>
             </div>
         </div>
         <div class="copyright">
-            <p>© 2025 Balaji Multi-Tech Solutions. All rights reserved.</p>
+            <p>© 2026 Balaji MultiTech Solutions. All rights reserved.</p>
         </div>
     </footer>
-    <div class="whatsapp-chat-container">
-        <button class="whatsapp-btn-rectangular" onclick="openWhatsApp()">
-            Chat & Book Now
-        </button>
 
-        <button class="whatsapp-btn-circular" onclick="openWhatsApp()" aria-label="Chat on WhatsApp">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                    d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H6L10 22L10 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z"
-                    fill="white" />
-            </svg>
-        </button>
-    </div>
+    <script src="js/header.js"></script>
     <script src="js/service.js"></script>
 </body>
 

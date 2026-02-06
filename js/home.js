@@ -1,35 +1,6 @@
 // Wait for DOM to be fully loaded
-document.addEventListener('DOMContentLoaded', function() {
-    // Mobile menu toggle functionality
-    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-
-    if (mobileMenuToggle && navMenu) {
-    mobileMenuToggle.addEventListener('click', function() {
-        this.classList.toggle('active');
-        navMenu.classList.toggle('active');
-    });
-
-    // Close menu when clicking on a link
-    const navLinks = navMenu.querySelectorAll('a');
-    navLinks.forEach(link => {
-        link.addEventListener('click', function() {
-            mobileMenuToggle.classList.remove('active');
-            navMenu.classList.remove('active');
-        });
-    });
-
-    // Close menu when clicking outside
-    document.addEventListener('click', function(event) {
-        const isClickInsideNav = navMenu.contains(event.target);
-        const isClickOnToggle = mobileMenuToggle.contains(event.target);
-        
-        if (!isClickInsideNav && !isClickOnToggle && navMenu.classList.contains('active')) {
-            mobileMenuToggle.classList.remove('active');
-            navMenu.classList.remove('active');
-        }
-    });
-}
+document.addEventListener('DOMContentLoaded', function () {
+    // Header logic moved to header.js
 
     // Smooth scrolling for navigation links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -48,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Call Now button functionality
     const callBtn = document.querySelector('.call-btn');
     if (callBtn) {
-        callBtn.addEventListener('click', function() {
+        callBtn.addEventListener('click', function () {
             window.location.href = 'tel:+919384250035';
         });
     }
@@ -59,9 +30,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Learn More buttons functionality
     document.querySelectorAll('.learn-more-btn').forEach(button => {
-        button.addEventListener('click', function() {
+        button.addEventListener('click', function () {
             // Redirect to service page
-            window.location.href = '../Service_page/service.html';
+            window.location.href = 'service.html';
         });
     });
 
@@ -72,7 +43,7 @@ document.addEventListener('DOMContentLoaded', function() {
             rootMargin: '0px 0px -50px 0px'
         };
 
-        const observer = new IntersectionObserver(function(entries) {
+        const observer = new IntersectionObserver(function (entries) {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.style.opacity = '1';
@@ -96,7 +67,7 @@ function openWhatsApp() {
     // Replace with your WhatsApp group link or phone number
     // Option 1: WhatsApp group link (if you have one)
     // window.open('https://chat.whatsapp.com/YOUR_GROUP_LINK', '_blank');
-    
+
     // Option 2: WhatsApp chat with phone number
     const phoneNumber = '919384250035'; // Phone number without + or spaces
     const message = encodeURIComponent('Hello! I would like to book a service.');

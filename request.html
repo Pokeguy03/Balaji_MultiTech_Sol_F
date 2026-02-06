@@ -5,160 +5,252 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Request a Service - Balaji Multi-Tech Solutions</title>
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/service.css">
     <link rel="stylesheet" href="css/request.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <header>
         <div class="header-container">
-            <div class="logo">Balaji Multi-Tech Solutions</div>
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+            <div class="logo">
+                <img src="images/Logo.jpeg" alt="BMS Logo"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2ZmZiIvPjx0ZXh0IHg9IjUwIiB5PSI1MCIgZm9udC1zaXplPSI0MCIgZmlsbD0iIzMzMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSI+Qk1TPC90ZXh0Pjwvc3ZnPg=='" />
+
+            </div>
+
+
             <nav class="nav-menu">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="product.html">Products</a></li>
                     <li><a href="service.html">Services</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
                     <li><a href="request.html" class="active">Request Form</a></li>
                 </ul>
             </nav>
-            <button class="call-btn">
-                <span>📞</span> <span class="call-text">Call Now</span>
-            </button>
+
+            <div class="header-actions">
+                <a href="tel:+919384250035" class="header-icon-btn icon-phone" aria-label="Call Now">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                </a>
+                <a href="https://wa.me/919384250035?text=Hello!%20I%20would%20like%20to%20book%20a%20service."
+                    class="header-icon-btn icon-whatsapp" aria-label="Chat on WhatsApp" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19L7.55 18.82L4.43 19.64L5.26 16.6L5.08 16.29C4.24 14.94 3.8 13.45 3.8 11.91C3.8 7.37 7.5 3.67 12.04 3.67C14.25 3.67 16.32 4.53 17.89 6.09C19.45 7.65 20.32 9.73 20.32 11.92C20.32 16.46 16.61 20.16 12.05 20.16ZM16.59 14.86C16.34 14.73 15.12 14.13 14.89 14.05C14.66 13.97 14.5 13.92 14.33 14.17C14.17 14.42 13.69 14.99 13.54 15.16C13.39 15.33 13.25 15.35 13 15.22C12.75 15.09 11.95 14.83 11 13.99C10.26 13.33 9.76 12.52 9.61 12.26C9.46 12 9.6 11.87 9.72 11.75C9.83 11.63 9.97 11.45 10.09 11.31C10.21 11.17 10.25 11.07 10.33 10.91C10.42 10.74 10.37 10.61 10.31 10.48C10.25 10.36 9.75 9.13 9.54 8.63C9.33 8.13 9.13 8.2 8.97 8.2H8.56C8.42 8.2 8.18 8.25 7.97 8.48C7.76 8.71 7.17 9.27 7.17 10.4C7.17 11.53 7.98 12.63 8.1 12.79C8.21 12.95 9.76 15.34 12.13 16.37C12.69 16.61 13.13 16.76 13.48 16.87C14.03 17.04 14.54 17.02 14.94 16.96C15.39 16.89 16.34 16.39 16.54 15.83C16.74 15.27 16.74 14.79 16.68 14.68C16.62 14.58 16.48 14.53 16.59 14.86Z">
+                        </path>
+                    </svg>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="request-page">
-        <div class="form-container">
-            <p class="form-top-title">Request a Service</p>
-            <h2 class="form-main-title">Fill in the details and we'll get back to you soon</h2>
+    <main>
+        <!-- Hero Section -->
+        <section class="service-hero">
+            <span class="service-hero-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                </svg>
+            </span>
+            <p>Request a Service</p>
+            <h1>Fill in the details and we'll get back to you soon</h1>
+        </section>
 
-            <div class="request-card">
-                <form id="serviceRequestForm">
-                    <div class="input-group">
-                        <label>Full Name *</label>
-                        <input type="text" id="custName" placeholder="Enter your full name" required>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Select Service *</label>
-                        <select id="serviceType" required>
-                            <option value="" disabled selected>Choose a service</option>
-                            <option value="AC Service">AC Service and Cleaning</option>
-                            <option value="Water Purifier">RO Water Purifier installation and Service</option>
-                            <option value="Inverter">Inverter installation and wiring</option>
-                            <option value="CCTV">CCTV setup and Repair</option>
-                            <option value="Cash Counting">Cash Counting Machine</option>
-                        </select>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Service Location *</label>
-                        <input type="text" id="location" placeholder="Enter your complete address" required>
-                    </div>
-
-                    <div class="date-time-row">
+        <!-- Service Request Section -->
+        <section class="service-list-section"> <!-- Reusing container style for consistency -->
+            <div class="form-container">
+                <div class="request-card">
+                    <form id="serviceRequestForm">
                         <div class="input-group">
-                            <label>Preferred Date *</label>
-                            <input type="date" id="serviceDate" required>
+                            <label>Full Name *</label>
+                            <input type="text" id="custName" placeholder="Enter your full name" required>
                         </div>
+
                         <div class="input-group">
-                            <label>Preferred Time *</label>
-                            <select id="serviceTime" required>
-                                <option value="" disabled selected>Select time</option>
-                                <option value="8 AM - 12 PM">Morning (8 AM - 12 PM)</option>
-                                <option value="12 PM - 4 PM">Afternoon (12 PM - 4 PM)</option>
-                                <option value="4 PM - 8 PM">Evening (4 PM - 8 PM)</option>
+                            <label>Select Service *</label>
+                            <select id="service-select" name="service">
+                                <option value="">-- Select a Service --</option>
+                                <option value="ac">Air Conditioner Service</option>
+                                <option value="cctv">CCTV Camera Service</option>
+                                <option value="water">Water Purifier Service</option>
+                                <option value="inverter">Inverter & Battery Service</option>
+                                <option value="cash">Cash Counting Machine</option>
                             </select>
                         </div>
-                    </div>
 
-                    <div class="input-group">
-                        <label>Phone Number *</label>
-                        <input type="tel" id="custPhone" placeholder="Enter your contact number" required>
-                    </div>
+                        <div class="input-group">
+                            <label>Service Location </label>
+                            <input type="text" id="location" placeholder="Enter your complete address" required>
+                        </div>
 
-                    <button type="submit" class="submit-request-btn">Submit Request</button>
-                </form>
+                        <div class="date-time-row">
+                            <div class="input-group">
+                                <label>Preferred Date </label>
+                                <input type="date" id="serviceDate" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Preferred Time </label>
+                                <select id="serviceTime" required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <option value="8 AM - 12 PM">Morning (8 AM - 12 PM)</option>
+                                    <option value="12 PM - 4 PM">Afternoon (12 PM - 4 PM)</option>
+                                    <option value="4 PM - 8 PM">Evening (4 PM - 8 PM)</option>
+                                </select>
+                            </div>
+                        </div>
 
-                <hr class="form-divider">
+                        <div class="input-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" id="custPhone" placeholder="Enter your contact number" required>
+                        </div>
 
-                <div class="trust-icons">
-                    <div class="trust-item">
-                        <span class="icon-bolt">⚡</span>
-                        <p>Fast Response</p>
-                    </div>
-                    <div class="trust-item">
-                        <span class="icon-lock">🔒</span>
-                        <p>Secure Booking</p>
-                    </div>
-                    <div class="trust-item">
-                        <span class="icon-check">✔️</span>
-                        <p>Verified Technicians</p>
+                        <button type="submit" class="submit-request-btn">Submit Request</button>
+                    </form>
+
+                    <hr class="form-divider">
+
+                    <div class="trust-icons">
+                        <div class="trust-item">
+                            <span class="icon-bolt">⚡</span>
+                            <p>Fast Response</p>
+                        </div>
+                        <div class="trust-item">
+                            <span class="icon-lock">🔒</span>
+                            <p>Secure Booking</p>
+                        </div>
+                        <div class="trust-item">
+                            <span class="icon-check">✔️</span>
+                            <p>Verified Technicians</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
     </main>
+    <section class="contact-section">
+        <h2 class="form-main-title">Get In Touch</h2>
 
+        <div class="contact-cards-container">
+            <div class="contact-card">
+                <div class="card-icon"><span>📞</span></div>
+                <div class="card-info">
+                    <h3>Phone</h3>
+                    <p>Akash S, B.E</p>
+                    <p class="highlight">+91 93842 50035</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="card-icon"><span>✉️</span></div>
+                <div class="card-info">
+                    <h3>Email</h3>
+                    <p class="highlight">balajimultitechsolutions@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="card-icon"><span>📍</span></div>
+                <div class="card-info">
+                    <h3>Address</h3>
+                    <p>Nookampalayam Road, Perumbakkam, Chennai - 600100</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-wrapper">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.828456382173!2d80.1982843!3d12.9187313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d8a8a8a8a8b%3A0x8a8a8a8a8a8a8a8a!2sPerumbakkam%2C%20Chennai%2C%20Tamil%20Nadu%20600100!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
     <footer>
         <div class="footer-container">
             <div class="footer-column">
-                <h3>Balaji Multi-Tech Solutions</h3>
+                <h3 class="logo-text">
+                    <img src="images/Logo.jpeg" alt="BMS" style="height:30px; vertical-align:middle; margin-right:5px;"
+                        onerror="this.style.display='none'" />
+                    Balaji MultiTech Solutions
+                </h3>
                 <p>Professional home services at your doorstep. Trusted by thousands of customers.</p>
             </div>
+
             <div class="footer-column">
-                <h3>Quick Links</h3>
+                <h4>Quick Links</h4>
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="product.html">Products</a></li>
                     <li><a href="service.html">Services</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
+
             <div class="footer-column">
-                <h3>Our Services</h3>
+                <h4>Our Services</h4>
                 <ul>
-                    <li><a href="#services">Air conditioner Service</a></li>
-                    <li><a href="#services">Water purifier Service</a></li>
-                    <li><a href="#services">Inverter and Battery Service</a></li>
-                    <li><a href="#services">CCTV Camera Service</a></li>
-                    <li><a href="#services">Cash Counting Machine service</a></li>
+                    <li><a href="service.html">AC Service & Cleaning</a></li>
+                    <li><a href="service.html">Water Purifier</a></li>
+                    <li><a href="service.html">Inverter Installation</a></li>
+                    <li><a href="service.html">CCTV Setup</a></li>
+                    <li><a href="service.html">Cash Counting Machine</a></li>
                 </ul>
             </div>
+
             <div class="footer-column">
-                <h3>Contact Us</h3>
-                <p><strong>Akash S</strong></p>
-                <p>Phone: +91 93842 50035</p>
-                <p>Email: balajimultitechsolutions@gmail.com</p>
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>Akash S, B.E</li>
+                    <li>Phone: +91 93842 50035</li>
+                    <li>Email: balajimultitechsolutions@gmail.com</li>
+                </ul>
+                <p style="margin-top: 1rem; font-size: 0.8rem;">
+                    Address: Nookampalayam Road, Perumbakkam, Chennai - 600100
+                </p>
             </div>
         </div>
         <div class="copyright">
-            <p>© 2025 Balaji Multi-Tech Solutions. All rights reserved.</p>
+            <p>© 2026 Balaji Multi-Tech Solutions. All rights reserved.</p>
         </div>
     </footer>
-    <div class="whatsapp-chat-container">
-        <button class="whatsapp-btn-rectangular" onclick="openWhatsApp()">
-            Chat & Book Now
-        </button>
-
-        <button class="whatsapp-btn-circular" onclick="openWhatsApp()" aria-label="Chat on WhatsApp">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Floating Contact Buttons -->
+    <div class="floating-contact-buttons">
+        <a href="tel:+919384250035" class="floating-btn phone-btn" aria-label="Call Now">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
                 <path
-                    d="M20 2H4C2.9 2 2 2.9 2 4V16C2 17.1 2.9 18 4 18H6L10 22L10 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z"
-                    fill="white" />
+                    d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 1.25 0 2.45.2 3.57.57.35.13.44.52.24.79l-2.2 2.2z" />
             </svg>
-        </button>
+        </a>
+        <a href="https://wa.me/919384250035?text=Hello!%20I%20would%20like%20to%20book%20a%20service."
+            class="floating-btn whatsapp-btn" aria-label="Chat on WhatsApp" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19L7.55 18.82L4.43 19.64L5.26 16.6L5.08 16.29C4.24 14.94 3.8 13.45 3.8 11.91C3.8 7.37 7.5 3.67 12.04 3.67C14.25 3.67 16.32 4.53 17.89 6.09C19.45 7.65 20.32 9.73 20.32 11.92C20.32 16.46 16.61 20.16 12.05 20.16ZM16.59 14.86C16.34 14.73 15.12 14.13 14.89 14.05C14.66 13.97 14.5 13.92 14.33 14.17C14.17 14.42 13.69 14.99 13.54 15.16C13.39 15.33 13.25 15.35 13 15.22C12.75 15.09 11.95 14.83 11 13.99C10.26 13.33 9.76 12.52 9.61 12.26C9.46 12 9.6 11.87 9.72 11.75C9.83 11.63 9.97 11.45 10.09 11.31C10.21 11.17 10.25 11.07 10.33 10.91C10.42 10.74 10.37 10.61 10.31 10.48C10.25 10.36 9.75 9.13 9.54 8.63C9.33 8.13 9.13 8.2 8.97 8.2H8.56C8.42 8.2 8.18 8.25 7.97 8.48C7.76 8.71 7.17 9.27 7.17 10.4C7.17 11.53 7.98 12.63 8.1 12.79C8.21 12.95 9.76 15.34 12.13 16.37C12.69 16.61 13.13 16.76 13.48 16.87C14.03 17.04 14.54 17.02 14.94 16.96C15.39 16.89 16.34 16.39 16.54 15.83C16.74 15.27 16.74 14.79 16.68 14.68C16.62 14.58 16.48 14.53 16.59 14.86Z" />
+            </svg>
+        </a>
     </div>
-    <script src="js/service.js"></script>
+
+    <script src="js/header.js"></script>
     <script>
         document.getElementById('serviceRequestForm').addEventListener('submit', function (e) {
             e.preventDefault();
@@ -185,6 +277,27 @@
 
             const whatsappURL = "https://wa.me/" + myNumber + "?text=" + message;
             window.open(whatsappURL, '_blank');
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // 1. Look at the URL for "?service=..."
+            const urlParams = new URLSearchParams(window.location.search);
+            const serviceRequested = urlParams.get('service');
+
+            // 2. Find the dropdown menu in the form
+            const selectElement = document.getElementById('service-select');
+
+            // 3. If a service was passed in the URL, select it automatically
+            if (serviceRequested && selectElement) {
+                selectElement.value = serviceRequested;
+
+                // Optional: Visual feedback (glow effect)
+                selectElement.style.boxShadow = "0 0 10px var(--accent-color)";
+                setTimeout(() => {
+                    selectElement.style.boxShadow = "none";
+                }, 2000);
+            }
         });
     </script>
 </body>
